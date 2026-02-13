@@ -1,0 +1,108 @@
+
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #1a1a2e 0%, #4a0e0e 100%);
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    overflow-x: hidden;
+}
+.counter-container {
+    text-align: center;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    margin: 20px auto;
+    width: 85%;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 20px rgba(255, 77, 109, 0.4);
+}
+
+#counter { font-size: 1.4rem; font-weight: bold; color: #ff4d6d; }
+
+.year-section {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 0;
+}
+
+.content {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    max-width: 80%;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 1s ease-out;
+}
+
+.content.visible { opacity: 1; transform: translateY(0); }
+
+img {
+    display: block;
+    margin: 20px auto;
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(255, 0, 0, 0.3);
+}
+
+
+.letter-container { min-height: 80px; margin: 20px 0; font-style: italic; }
+
+.floating-rose {
+    position: fixed;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 50px;
+    z-index: 1000;
+    opacity: 0.3;
+    pointer-events: none;
+}
+
+.music-icon {
+    position: fixed;
+    bottom: 20px; right: 20px;
+    background: #ff4d6d;
+    padding: 10px; border-radius: 50%;
+    cursor: pointer; z-index: 1100;
+}
+
+button {
+    display: block;
+    margin: 30px auto;
+    padding: 12px 30px;
+    background: #ff4d6d;
+    color: white; border: none;
+    border-radius: 25px; cursor: pointer;
+    font-weight: bold; font-size: 1.1rem;
+    box-shadow: 0 5px 15px rgba(255, 77, 109, 0.3);
+    transition: all 0.3s ease;
+}
+
+button:hover { transform: scale(1.05); background: #660f1f; }
+
+.hidden-quote {
+    opacity: 0;
+    margin-top: 30px;
+    font-size: 1.2rem;
+    font-style: italic;
+    color: #ffb6c1;
+    transition: opacity 2s ease-in;
+}
+
+.reveal { opacity: 1 !important; }
+
+.falling-heart {
+    position: fixed; top: -20px;
+    z-index: 999;
+    animation: fall linear forwards;
+}
+
+@keyframes fall { to { transform: translateY(105vh) rotate(360deg); } }
